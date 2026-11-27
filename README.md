@@ -2,6 +2,8 @@
 
 A self-contained listening page built around Herman Suede's **real** public catalogue.
 
+**Live demo:** https://dist-two-blue-62.vercel.app
+
 Open `index.html` in a browser. No build step or server is required.
 
 ## What is in it
