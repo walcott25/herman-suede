@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Herman Suede — real songs, real artwork and official listening links.">
+  <meta name="theme-color" content="#f4f5f1">
+  <title>Herman Suede — Music</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="side-top">
+        <a class="side-brand" href="#top">
+          <img class="side-brand-logo" src="logo.png" alt="" width="44" height="44">
+          <span class="side-brand-name">Herman Suede</span>
+        </a>
+
+        <nav class="side-nav" aria-label="Sections">
+          <p class="nav-label">Listen</p>
+          <a class="nav-link active" href="#top" data-step="1"><span class="nav-num">01</span> Now playing</a>
+          <a class="nav-link" href="#story" data-step="2"><span class="nav-num">02</span> Behind the song</a>
+          <a class="nav-link" href="#about" data-step="3"><span class="nav-num">03</span> About Herman</a>
+          <a class="nav-link" href="#catalogue" data-step="4"><span class="nav-num">04</span> All 28 tracks</a>
+          <a class="nav-link" href="#follow" data-step="5"><span class="nav-num">05</span> Follow</a>
+        </nav>
+      </div>
+
+      <div class="side-status">
+        <p class="nav-label">Source</p>
+        <p><span class="status-dot ok"></span> Audiomack artist page</p>
+        <p><span class="status-dot ok"></span> Official track links</p>
+        <p><span class="status-dot ok"></span> Real audio streams</p>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <!-- ============ TOP BAR ============ -->
+      <header class="topbar">
+        <a class="topbar-brand" href="#top">
+          <img src="logo.png" alt="" width="28" height="28">
+          <span>Herman Suede</span>
+        </a>
+        <div class="crumbs">
+          <span>Profile 06</span><span class="crumb-sep">/</span><strong id="crumbCurrent">Now playing</strong>
+        </div>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span id="scrollProgressFill"></span></div>
+        <nav class="mobile-nav" aria-label="Sections">
+          <a href="#top" data-step="1">01</a><a href="#story" data-step="2">02</a><a href="#about" data-step="3">03</a><a href="#catalogue" data-step="4">04</a><a href="#follow" data-step="5">05</a>
+        </nav>
+        <div class="top-actions">
+          <span class="kbd-hint"><kbd>Space</kbd> play <span class="dot-sep">&middot;</span> <kbd>J</kbd><kbd>K</kbd> tracks</span>
+          <a class="pill-btn" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer">Open Audiomack <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </header>
+
+      <main id="top">
+        <!-- ============ HERO ============ -->
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-bg" aria-hidden="true"></div>
+          <div class="hero-wave" id="heroWave" aria-hidden="true"></div>
+          <div class="hero-art">
+            <img class="hero-portrait" src="Herman-4.png" alt="Herman Suede" width="1080" height="1350">
+          </div>
+
+          <div class="hero-info">
+            <p class="hero-eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span>Ghana <span class="dot-sep">&middot;</span> Afrosounds / Afrobeats</span></p>
+            <h1 id="hero-title">Herman Suede</h1>
+            <p class="hero-lede">Twenty-eight tracks, the artwork and credits behind each release, and every official listening link in one place.</p>
+            <div class="hero-actions">
+              <button class="btn-green" id="heroPlay" type="button"><span aria-hidden="true">&#9654;</span> Play latest release</button>
+              <a class="hero-link" href="#catalogue">Browse all 28 tracks <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ PLAYER ============ -->
+        <section class="panel-section" id="track" aria-labelledby="player-heading">
+          <div class="section-head">
+            <div>
+              <p class="overline section-eyebrow"><span class="eyebrow-num">01</span><span class="eyebrow-rule"></span><span class="eyebrow-label">Now playing</span></p>
+              <h2 id="player-heading">Listen to a real track</h2>
+            </div>
+            <div class="head-tags">
+              <span class="tag tag-ok" id="sourceTag">Official stream</span>
+              <span class="tag" id="trackCountTag">28 tracks</span>
+            </div>
+          </div>
+
+          <div class="studio" id="explore">
+            <div class="studio-main">
+              <div class="player-bg" id="playerBg" aria-hidden="true"></div>
+              <div class="track-strip">
+                <div class="track-id">
+                  <img class="track-art" id="trackArt" alt="Track artwork">
+                  <div>
+                    <strong id="trackTitle">Loading…</strong>
+                    <span id="trackArtist">Herman Suede</span>
+                  </div>
+                </div>
+                <div class="strip-meta">
+                  <div class="meter" id="meter" role="img" aria-label="Level meter"><span></span><span></span></div>
+                  <span class="strip-format" id="trackFormat">Audiomack</span>
+                </div>
+              </div>
+
+              <div class="editor-toolbar">
+                <span class="tool-label">Waveform</span>
+                <span class="tool-hint" id="waveHint">Real track amplitude</span>
+                <div class="transport-spacer"></div>
+                <span class="tool-hint">Click the wave to seek <span class="dot-sep">&middot;</span> <kbd>Space</kbd> to play</span>
+              </div>
+
+              <div class="ruler" id="ruler" aria-hidden="true"></div>
+
+              <div class="waveform" id="waveform" role="slider" tabindex="0" aria-label="Track position" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+                <div class="gridlines" id="gridlines" aria-hidden="true"></div>
+                <div class="bars" id="bars" aria-hidden="true"></div>
+                <div class="playhead" id="playhead" aria-hidden="true"></div>
+              </div>
+
+              <div class="transport">
+                <button class="t-btn" id="prevTrack" type="button" aria-label="Previous track" title="Previous track (K)">&#9664;&#9664;</button>
+                <button class="t-btn t-play" id="playBtn" type="button" aria-label="Play track" title="Play / pause (Space)"><span id="playGlyph" aria-hidden="true">&#9654;</span></button>
+                <button class="t-btn" id="nextTrack" type="button" aria-label="Next track" title="Next track (J)">&#9654;&#9654;</button>
+                <span class="timecode"><span id="currentTime">0:00</span><span class="timecode-sep">/</span><span id="duration">0:00</span></span>
+                <div class="transport-spacer"></div>
+                <a class="t-text" id="trackLink" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer">Open on Audiomack <span aria-hidden="true">&nearr;</span></a>
+                <button class="t-text" id="muteBtn" type="button" aria-label="Mute audio" aria-pressed="false"><span id="muteGlyph" aria-hidden="true">&#128266;</span> <span class="mute-label">Mute</span></button>
+              </div>
+
+              <div class="hook-card" id="hookCard">
+                <div class="hook-copy">
+                  <p class="hook-label" id="hookLabel">Clue 01 <span class="dot-sep">&middot;</span> before you hear the story</p>
+                  <p class="hook-text" id="hookText">Listening for a clue…</p>
+                </div>
+                <span class="hook-chip" id="hookChip">Payoff after 30s</span>
+              </div>
+
+              <p class="audio-note" id="streamNote">Audio is streamed directly from Audiomack.</p>
+            </div>
+
+            <!-- Track details -->
+            <aside class="detail-panel" aria-labelledby="detail-heading">
+              <div class="detail-head"><h3 id="detail-heading">Track details</h3><span class="approved-badge"><span aria-hidden="true">&#10003;</span> Real data</span></div>
+
+              <div class="detail-cover">
+                <img id="detailArt" alt="Track artwork">
+              </div>
+
+              <h4 id="detailTitle">—</h4>
+              <p class="detail-artist" id="detailArtist">Herman Suede</p>
+
+              <dl class="detail-list">
+                <div><dt>Album</dt><dd id="detailAlbum">—</dd></div>
+                <div><dt>Released</dt><dd id="detailReleased">—</dd></div>
+                <div><dt>Producer</dt><dd id="detailProducer">—</dd></div>
+                <div><dt>Genre</dt><dd id="detailGenre">—</dd></div>
+                <div><dt>Plays</dt><dd id="detailPlays">—</dd></div>
+              </dl>
+
+              <a class="btn-green btn-full" id="detailLink" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer">Open this track <span aria-hidden="true">&nearr;</span></a>
+              <p class="detail-foot">Artwork and metadata come from the artist’s Audiomack account.</p>
+            </aside>
+          </div>
+
+          <div class="gate-card" id="gateCard" aria-labelledby="gateHeading">
+            <div class="gate-art">
+              <img id="gateArt" alt="Signature song artwork">
+              <span class="gate-lock" id="gateLock" aria-hidden="true">&#128274;</span>
+            </div>
+            <div class="gate-main">
+              <p class="gate-kicker" id="gateKicker">Listening gate <span class="dot-sep">&middot;</span> signature song</p>
+              <h3 id="gateHeading">Listen to unlock She Get</h3>
+              <p class="gate-copy" id="gateCopy">Play 30 seconds of “Be Mine”, the break-out single from Herman Suede’s early catalogue. The lock resets when the page reloads.</p>
+              <div class="gate-meter" id="gateMeter" role="progressbar" aria-label="Signature listening progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="gateFill"></span></div>
+              <p class="gate-progress-label" id="gateProgressLabel">0:00 / 0:30 listened</p>
+            </div>
+            <div class="gate-actions">
+              <span class="tag" id="gateStatus" aria-live="polite">Locked</span>
+              <button class="btn-green" id="gatePlay" type="button"><span aria-hidden="true">&#9654;</span> Play signature song</button>
+              <button class="btn-ghost" id="gateOpen" type="button" hidden>Play She Get</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ AFTER LISTENING ============ -->
+        <section class="panel-section" id="story" aria-labelledby="story-heading">
+          <div class="section-head">
+            <div><p class="overline section-eyebrow"><span class="eyebrow-num">02</span><span class="eyebrow-rule"></span><span class="eyebrow-label">After listening</span></p><h2 id="story-heading">The story, then the people</h2></div>
+            <div class="head-tags">
+              <span class="tag" id="storyStatus" aria-live="polite">Listen to unlock</span>
+              <span class="tag tag-ok">Sourced</span>
+            </div>
+          </div>
+
+          <div class="story-card" id="storyCard">
+            <div class="story-lock" id="storyLock">
+              <span class="story-lock-icon" aria-hidden="true">&#9654;</span>
+              <div class="story-lock-copy">
+                <h3>Listen to unlock <span id="lockTrackTitle">the track</span></h3>
+                <p>Play 30 seconds of this track to reveal the story behind it and the people who made it.</p>
+              </div>
+              <div class="story-lock-meter" id="storyLockMeter" role="progressbar" aria-label="Listening progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="storyLockFill"></span></div>
+            </div>
+
+            <div class="story-body" id="storyBody" hidden>
+              <article class="story-main">
+                <p class="overline" id="storyKicker">The story behind the track</p>
+                <h3 id="storyTitle">—</h3>
+                <p class="story-lede" id="storyLede"></p>
+                <div class="story-copy" id="storyCopy"></div>
+                <div class="story-sources" id="storySources"></div>
+              </article>
+
+              <aside class="story-people" aria-labelledby="people-heading">
+                <div class="story-people-head"><h4 id="people-heading">People who made it</h4><span class="tag">Sourced</span></div>
+                <div id="storyPeople"></div>
+                <p class="story-foot">Credits and context come from the artist’s public Audiomack release and the cited published sources.</p>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ CATALOGUE ============ -->
+        <section class="panel-section" id="catalogue" aria-labelledby="catalogue-heading">
+          <div class="section-head">
+            <div><p class="overline section-eyebrow"><span class="eyebrow-num">04</span><span class="eyebrow-rule"></span><span class="eyebrow-label">Full catalogue</span></p><h2 id="catalogue-heading">All 28 tracks</h2></div>
+            <p class="section-aside">Click a title to play it here. The arrow opens the real release on Audiomack.</p>
+          </div>
+
+          <div class="catalogue-layout">
+            <div class="tracklist-card">
+              <div class="list-tools">
+                <label class="sr-only" for="search">Search tracks</label>
+                <input id="search" type="search" placeholder="Search titles, albums or genres…" autocomplete="off">
+                <div class="sort-group" role="group" aria-label="Sort tracks">
+                  <button type="button" class="active" data-sort="date">Newest</button>
+                  <button type="button" data-sort="plays">Most played</button>
+                  <button type="button" data-sort="title">A&ndash;Z</button>
+                </div>
+              </div>
+              <div class="list-head"><span>#</span><span>Track</span><span>Album / genre</span><span>Time</span><span>Link</span></div>
+              <div id="trackList"></div>
+              <p class="list-foot" id="listFoot">Showing all 28 tracks.</p>
+            </div>
+
+            <div class="platform-card">
+              <p class="overline">Where else to listen</p>
+              <h3>Herman Suede</h3>
+              <p class="platform-desc">Official artist pages</p>
+              <div class="platform-list">
+                <a class="platform" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer"><span class="platform-name">Audiomack</span><span class="platform-state">Full catalogue <span aria-hidden="true">&nearr;</span></span></a>
+                <a class="platform" href="https://open.spotify.com/artist/795E5FXQUgbjuPBxk6igGm" target="_blank" rel="noopener noreferrer"><span class="platform-name">Spotify</span><span class="platform-state">Artist page <span aria-hidden="true">&nearr;</span></span></a>
+                <a class="platform" href="https://music.apple.com/us/artist/herman-suede/1301306379" target="_blank" rel="noopener noreferrer"><span class="platform-name">Apple Music</span><span class="platform-state">Artist page <span aria-hidden="true">&nearr;</span></span></a>
+                <a class="platform" href="https://www.youtube.com/c/HermanSuede" target="_blank" rel="noopener noreferrer"><span class="platform-name">YouTube</span><span class="platform-state">Videos <span aria-hidden="true">&nearr;</span></span></a>
+              </div>
+              <p class="platform-foot">These are verified public artist pages, not placeholder links.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ ARTIST PORTFOLIO ============ -->
+        <section class="panel-section" id="about" aria-labelledby="about-heading">
+          <div class="section-head">
+            <div><p class="overline section-eyebrow"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span class="eyebrow-label">Artist portfolio</span></p><h2 id="about-heading">Herman Suede, beyond the tracks</h2></div>
+            <div class="head-tags">
+              <span class="tag tag-ok">Sourced biography</span>
+              <span class="tag">No invented claims</span>
+            </div>
+          </div>
+
+          <div class="bio-top" id="bioTop"></div>
+          <div class="quote-story" id="quoteStory"></div>
+          <div class="gallery-panel">
+            <div class="gallery-head">
+              <div>
+                <p class="overline">The archive</p>
+                <h3>Real images, real moments</h3>
+              </div>
+              <p>Click any frame to open it larger. Press <kbd>Esc</kbd> to close, or use the arrow keys to move through the gallery. Every press image links back to where it was published.</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </div>
+          <div class="bio-features" id="bioFeatures"></div>
+          <div class="bio-sources" id="bioSources"></div>
+        </section>
+
+        <!-- ============ FOLLOW ============ -->
+        <section class="panel-section" id="follow" aria-labelledby="follow-heading">
+          <div class="section-head">
+            <div><p class="overline section-eyebrow"><span class="eyebrow-num">05</span><span class="eyebrow-rule"></span><span class="eyebrow-label">Come back</span></p><h2 id="follow-heading">Follow the next release</h2></div>
+            <p class="section-aside">Official channels only. No forms, no invented sign-ups.</p>
+          </div>
+
+          <div class="return-grid">
+            <a class="form-card link-card" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer">
+              <span class="card-tag">A</span>
+              <h3>Follow on Audiomack</h3>
+              <p>New uploads, play counts and the full catalogue, straight from the artist page.</p>
+              <span class="link-cta">Open profile <span aria-hidden="true">&nearr;</span></span>
+            </a>
+            <a class="form-card link-card" href="https://www.instagram.com/hermansuede1" target="_blank" rel="noopener noreferrer">
+              <span class="card-tag">B</span>
+              <h3>Instagram</h3>
+              <p>Release announcements, studio updates and tour news from Herman Suede.</p>
+              <span class="link-cta">Open profile <span aria-hidden="true">&nearr;</span></span>
+            </a>
+            <a class="form-card link-card" href="https://x.com/hermansuede" target="_blank" rel="noopener noreferrer">
+              <span class="card-tag">C</span>
+              <h3>X / Twitter</h3>
+              <p>Short updates and direct posts from the artist account.</p>
+              <span class="link-cta">Open profile <span aria-hidden="true">&nearr;</span></span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="footer-brand"><img class="footer-logo" src="logo.png" alt="" width="22" height="22"> Herman Suede <span class="dot-sep">&middot;</span> Real catalogue</p>
+        <p>Track titles, artwork, credits and listening links come from the artist’s public Audiomack account. Audio streams from Audiomack’s CDN.</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ============ PERSISTENT MINI PLAYER ============ -->
+  <div class="mini-player" aria-label="Player">
+    <div class="mini-track">
+      <img class="mini-art" id="miniArt" alt="">
+      <span class="mini-id"><strong id="miniTitle">Loading…</strong><small id="miniArtist">Herman Suede</small></span>
+    </div>
+    <div class="mini-controls">
+      <button type="button" id="miniPrev" aria-label="Previous track">&#9664;&#9664;</button>
+      <button type="button" class="mini-play" id="miniPlay" aria-label="Play track"><span id="miniGlyph" aria-hidden="true">&#9654;</span></button>
+      <button type="button" id="miniNext" aria-label="Next track">&#9654;&#9654;</button>
+    </div>
+    <div class="mini-progress">
+      <span id="miniTime" class="mini-time">0:00</span>
+      <div class="mini-bar" id="miniBar" role="slider" tabindex="0" aria-label="Track position" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"><span id="miniFill"></span></div>
+      <span id="miniDuration" class="mini-time">0:00</span>
+    </div>
+    <div class="mini-extra">
+      <a id="miniLink" href="https://audiomack.com/hermansuede" target="_blank" rel="noopener noreferrer">Open track</a>
+      <button type="button" id="miniMute" aria-label="Mute audio" aria-pressed="false"><span id="miniMuteGlyph" aria-hidden="true">&#128266;</span></button>
+      <div class="mini-meter" id="miniMeter" aria-hidden="true"><span></span><span></span></div>
+    </div>
+  </div>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&#10005;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" alt="">
+      <figcaption>
+        <span class="lightbox-kind" id="lightboxKind"></span>
+        <h2 id="lightboxTitle"></h2>
+        <p id="lightboxCaption"></p>
+        <a id="lightboxSource" href="#" target="_blank" rel="noopener noreferrer">View published source <span aria-hidden="true">&nearr;</span></a>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+    <span class="lightbox-count" id="lightboxCount" aria-live="polite"></span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="audio" preload="metadata"></audio>
+  <script src="songs.js"></script>
+  <script src="stories.js"></script>
+  <script src="portfolio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
